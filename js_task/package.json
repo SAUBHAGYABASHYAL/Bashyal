@@ -1,0 +1,17 @@
+{
+  "name": "js_task",
+  "version": "1.0.0",
+  "description": "Javascript library task",
+  "main": "main.js",
+  "scripts": {
+    "test": "mocha",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^11.7.2"
+  }
+}
